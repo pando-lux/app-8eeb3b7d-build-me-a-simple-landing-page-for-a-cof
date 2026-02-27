@@ -1,0 +1,8 @@
+{
+  "name": "bean-and-brew",
+  "version": "1.0.0",
+  "description": "Bean & Brew coffee shop static landing page",
+  "scripts": {
+    "build": "echo 'Build complete — static site requires no compilation.'"
+  }
+}
